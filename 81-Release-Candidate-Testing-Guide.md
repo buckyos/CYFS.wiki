@@ -25,10 +25,10 @@ There are two ways to grab the latest release candidate: pre-compiled binary or 
 # **The Most Important Step**
 Thank you for your help in making CYFS as robust as it can be. Please remember to add a comment on [v81 testing issue detailing](https://github.com/buckyos/CYFS/issues/211):
 
-Your hardware and operating system
-Which release candidate you tested and whether you compiled from source or used a binary
-What you tested
-Any other relevant findings
+1. Your hardware and operating system
+2. Which release candidate you tested and whether you compiled from source or used a binary
+3. What you tested
+4. Any other relevant findings
 Don't be hesitate to leave a comment even if everything worked as expected! We want to hear from you and so it doesn't count unless you leave some feedback.
 
 Thanks for your contribution and for taking the time to make CYFS super. For feedback on this guide, please visit [#210](https://github.com/buckyos/CYFS/issues/210).
